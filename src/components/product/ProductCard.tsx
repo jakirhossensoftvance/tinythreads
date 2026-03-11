@@ -99,7 +99,7 @@ const ProductCard = ({ product, index }: ProductCardProps) => {
           {product.name}
         </h3>
 
-        <PriceTag price={product.price} originalPrice={product.originalPrice} />
+        <PriceTag price={product.price} originalPrice={product.original_price} />
 
         {/* Sizes */}
         <SizeSelector sizes={product.sizes} selected={selectedSize} onSelect={setSelectedSize} />

@@ -6,6 +6,8 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { CartProvider } from "@/lib/cart";
 import Index from "./pages/Index.tsx";
 import NotFound from "./pages/NotFound.tsx";
+import Success from "./pages/Success.tsx";
+import Canceled from "./pages/Canceled.tsx";
 
 const queryClient = new QueryClient();
 
@@ -18,6 +20,8 @@ const App = () => (
         <BrowserRouter>
           <Routes>
             <Route path="/" element={<Index />} />
+            <Route path="/success" element={<Success />} />
+            <Route path="/canceled" element={<Canceled />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>

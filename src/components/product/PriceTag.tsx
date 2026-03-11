@@ -4,7 +4,7 @@ const ACCENT_COLORS = ["bg-primary", "bg-secondary", "bg-tertiary", "bg-quaterna
 
 interface PriceTagProps {
   price: number;
-  originalPrice?: number;
+  originalPrice?: number | null;
   className?: string;
 }
 

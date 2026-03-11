@@ -43,7 +43,16 @@ const Footer = () => (
 
       <div className="mt-12 flex flex-col items-center gap-4 border-t-2 border-dashed border-muted pt-8 md:flex-row md:justify-between">
         <p className="font-heading text-xs font-bold uppercase tracking-widest text-foreground/30">
-          MADE WITH <Heart className="inline h-3 w-3 fill-primary text-primary" /> AND ZERO RESTRAINT © 2026
+          MADE WITH <Heart className="inline h-3 w-3 fill-primary text-primary" /> BY{" "}
+          <a
+            href="https://github.com/jakir-hossen-4928"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary hover:text-secondary transition-colors"
+          >
+            JAKIR HOSSEN
+          </a>{" "}
+          © 2026
         </p>
         <div className="flex gap-3">
           <a href="#" className="text-foreground/40 transition-colors hover:text-secondary" aria-label="Instagram">
